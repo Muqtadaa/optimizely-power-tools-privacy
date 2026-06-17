@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Optimizely Power Tools</title>
+    <meta name="description" content="Privacy policy for the Optimizely Power Tools Chrome extension. All data stays on your device; nothing is collected or sold." />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230037ff'/%3E%3Cpath d='M18 4 9.5 18H14l-2 10 10.5-15H18l2-9z' fill='%23fff'/%3E%3C/svg%3E"
+    />
+    <style>
+      :root {
+        --bg: #f7f8fc;
+        --surface: #ffffff;
+        --fg: #1a1c28;
+        --muted: #5d6173;
+        --border: #e4e6ef;
+        --accent: #0037ff;
+        color-scheme: light;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.65;
+        font-size: 16px;
+      }
+      .wrap { max-width: 680px; margin: 0 auto; padding: 56px 22px 80px; }
+      header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+      .mark {
+        width: 44px; height: 44px; border-radius: 10px; flex: 0 0 auto;
+        background: var(--accent); display: grid; place-items: center;
+      }
+      .mark svg { width: 24px; height: 24px; display: block; }
+      .brand { font-size: 14px; font-weight: 600; letter-spacing: 0.01em; }
+      .brand small { display: block; color: var(--muted); font-weight: 400; }
+      h1 { font-size: 30px; line-height: 1.2; letter-spacing: -0.01em; margin: 28px 0 4px; }
+      .updated { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+      .lede {
+        font-size: 17px; color: var(--fg); background: var(--surface);
+        border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 0 0 36px;
+      }
+      .lede strong { color: var(--accent); }
+      h2 { font-size: 19px; letter-spacing: -0.005em; margin: 40px 0 10px; }
+      p { margin: 0 0 14px; }
+      ul { margin: 0 0 14px; padding-left: 22px; }
+      li { margin: 0 0 9px; }
+      li strong { font-weight: 600; }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.88em; background: #eef0f8; padding: 1px 6px; border-radius: 5px; color: #2a2d3c;
+      }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+      footer { color: var(--muted); font-size: 14px; }
+      .pill {
+        display: inline-block; font-size: 12.5px; font-weight: 600; color: var(--accent);
+        background: rgba(0, 55, 255, 0.08); border-radius: 999px; padding: 3px 11px; margin-bottom: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M18 4 9.5 18H14l-2 10 10.5-15H18l2-9z" fill="#fff" /></svg>
+        </span>
+        <span class="brand">Optimizely Power Tools<small>Chrome extension</small></span>
+      </header>
+
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: June 16, 2026</p>
+
+      <p class="lede">
+        <strong>Everything stays on your device.</strong> Optimizely Power Tools does not collect, sell,
+        or transmit your data to the developer or any third party. The only servers it talks to are the
+        official Optimizely and Figma APIs, and only to perform the actions you ask for.
+      </p>
+
+      <h2>What the extension stores</h2>
+      <p>All data is stored locally in your browser (via <code>chrome.storage.local</code> and IndexedDB) on your own device:</p>
+      <ul>
+        <li><strong>Optimizely Personal Access Token</strong> (optional) — if you add one in Options, it is stored locally and sent only to <code>api.optimizely.com</code> as an authorization header.</li>
+        <li><strong>In-session Optimizely token</strong> — when no token is set, the extension reads the token your authenticated Optimizely session already keeps in the page, and uses it only to call <code>api.optimizely.com</code>. It is held in memory and not written to disk.</li>
+        <li><strong>Figma Personal Access Token</strong> (optional) — stored locally; sent only to <code>api.figma.com</code> to render the frame images you attach.</li>
+        <li><strong>Entity snapshots</strong> — copies of experiments and campaigns you view, stored locally to provide version-history restore points.</li>
+        <li><strong>Figma attachments and preferences</strong> — which Figma frame is linked to a variation, and small UI settings, stored locally.</li>
+      </ul>
+
+      <h2>What the extension does not do</h2>
+      <ul>
+        <li>It does not collect analytics or telemetry.</li>
+        <li>It does not send your data to the developer or any server other than Optimizely's and Figma's official APIs.</li>
+        <li>It does not include or load any remote code.</li>
+        <li>It does not sell or share your data with anyone.</li>
+      </ul>
+
+      <h2>Network access</h2>
+      <ul>
+        <li><code>api.optimizely.com</code> — read and update your Optimizely experiments, campaigns, audiences, events, pages, and change history, on your behalf.</li>
+        <li><code>api.figma.com</code> and Figma's image CDN — render Figma frame images you attach (only when you add a Figma token and attach a frame).</li>
+      </ul>
+
+      <h2>Removing your data</h2>
+      <p>
+        Uninstalling the extension removes all locally stored data. You can also clear a stored token at any
+        time from the extension's Options page.
+      </p>
+
+      <hr />
+      <footer>
+        <span class="pill">Independent tool</span>
+        <p>Optimizely Power Tools is an independent project and is not affiliated with or endorsed by Optimizely.</p>
+        <p>Questions: <a href="mailto:muqdara95@gmail.com">muqdara95@gmail.com</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
